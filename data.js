@@ -1,4 +1,4 @@
-/* Checklist content exported from Bank_Cybersecurity_Audit_Checklist_4.xlsx. Do not edit by hand. */
+/* Checklist content exported from Bank_Cybersecurity_Audit_Checklist_4.xlsx. Action items reworded as client responsibilities. */
 window.AUDIT_DATA = {
  "items": [
   {
@@ -16,10 +16,10 @@ window.AUDIT_DATA = {
     "Third party / vendor"
    ],
    "actions": [
-    "Obtain the current policy and check its approval date and owner.",
-    "Confirm it is published where staff can find it (e.g., intranet).",
-    "Check evidence it was shared with relevant vendors and business partners.",
-    "Confirm there is a defined process for keeping it up to date."
+    "Maintain an approved information security policy with a named owner and approval date.",
+    "Publish the policy where all staff can easily find it (e.g., intranet).",
+    "Share the policy with relevant vendors and business partners and keep proof of distribution.",
+    "Define and follow a process for keeping the policy up to date."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -47,10 +47,10 @@ window.AUDIT_DATA = {
     "question": "هل لدى البنك سياسة شاملة لأمن المعلومات تم وضعها ونشرها وتحديثها ومشاركتها مع جميع الموظفين والموردين وشركاء العمل المعنيين؟",
     "simple": "هل لدى البنك مجموعة رسمية ومكتوبة من قواعد الأمن، معتمدة ومحدَّثة، وتم توزيعها على كل من يجب عليه الالتزام بها، بما في ذلك الشركات الخارجية؟",
     "actions": [
-     "الحصول على السياسة الحالية والتحقق من تاريخ اعتمادها ومن الجهة المسؤولة عنها.",
-     "التأكد من نشرها في مكان يمكن للموظفين الوصول إليه (مثل الشبكة الداخلية).",
-     "التحقق من وجود دليل على مشاركتها مع الموردين وشركاء العمل المعنيين.",
-     "التأكد من وجود إجراء محدد لتحديثها باستمرار."
+     "الاحتفاظ بسياسة معتمدة لأمن المعلومات مع تحديد المسؤول عنها وتاريخ اعتمادها.",
+     "نشر السياسة في مكان يسهل على جميع الموظفين الوصول إليه (مثل الشبكة الداخلية).",
+     "مشاركة السياسة مع الموردين وشركاء العمل المعنيين والاحتفاظ بما يثبت توزيعها.",
+     "تحديد إجراء لتحديث السياسة باستمرار والالتزام به."
     ],
     "justification": "بدون سياسة واحدة متفق عليها، يضع كل فريق قواعده الخاصة، مما يترك ثغرات ويجعل من المستحيل محاسبة أي شخص وفق معيار واضح."
    }
@@ -70,9 +70,9 @@ window.AUDIT_DATA = {
     "Acknowledgment"
    ],
    "actions": [
-    "Review the policy section that defines roles (CISO, IT, staff, etc.).",
-    "Sample several employees and check for a signed or recorded acknowledgment.",
-    "Confirm who has authority to approve security exceptions."
+    "Define security roles and responsibilities in the policy (CISO, IT, staff, etc.).",
+    "Require all employees to sign or electronically record acknowledgment of their responsibilities.",
+    "Formally assign the authority to approve security exceptions."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -100,9 +100,9 @@ window.AUDIT_DATA = {
     "question": "هل تحدد السياسة الأمنية بوضوح الأدوار والمسؤوليات الأمنية لجميع الموظفين، وهل أقرّ الموظفون بها؟",
     "simple": "هل هناك توثيق مكتوب يحدد المسؤول عن كل مهمة أمنية، وهل أكد كل موظف أنه قرأ دوره وفهمه؟",
     "actions": [
-     "مراجعة قسم السياسة الذي يحدد الأدوار (مسؤول أمن المعلومات، تقنية المعلومات، الموظفون، إلخ).",
-     "اختيار عينة من الموظفين والتحقق من وجود إقرار موقَّع أو مسجَّل.",
-     "التأكد من الجهة المخوَّلة باعتماد الاستثناءات الأمنية."
+     "تحديد الأدوار والمسؤوليات الأمنية في السياسة (مسؤول أمن المعلومات، تقنية المعلومات، الموظفين، إلخ).",
+     "إلزام جميع الموظفين بالإقرار بمسؤولياتهم بالتوقيع أو التسجيل الإلكتروني.",
+     "إسناد صلاحية الموافقة على الاستثناءات الأمنية بشكل رسمي."
     ],
     "justification": "عندما لا يتولى أحد مسؤولية مهمة أمنية فإنها لا تُنجَز؛ كما أن وضوح المسؤولية ضروري للمساءلة بعد وقوع أي حادث."
    }
@@ -123,10 +123,10 @@ window.AUDIT_DATA = {
     "Likelihood / impact"
    ],
    "actions": [
-    "List requirements where the bank chose its own frequency.",
-    "Obtain the targeted risk analysis for each one.",
-    "Check each includes assets, threats, contributing factors, and the resulting decision.",
-    "Confirm the analyses are reviewed and approved by management."
+    "Identify every PCI DSS requirement where the bank sets its own frequency.",
+    "Perform and document a targeted risk analysis for each of these requirements.",
+    "Include assets, threats, contributing factors and the resulting decision in each analysis.",
+    "Have management review and approve the analyses."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -154,10 +154,10 @@ window.AUDIT_DATA = {
     "question": "في الحالات التي يسمح فيها معيار PCI DSS للبنك باختيار عدد مرات تنفيذ نشاط ما، هل يوجد تحليل مخاطر موجَّه وموثَّق يحدد الأصول والتهديدات وعوامل الاحتمالية والأثر؟",
     "simple": "بالنسبة للمهام الأمنية التي تسمح القواعد للبنك باختيار عدد مرات تنفيذها، هل قام البنك بتوثيق دراسة مدروسة للمخاطر تبرر اختياره؟",
     "actions": [
-     "حصر المتطلبات التي اختار فيها البنك عدد مرات التنفيذ بنفسه.",
-     "الحصول على تحليل المخاطر الموجَّه لكل منها.",
-     "التحقق من أن كل تحليل يتضمن الأصول والتهديدات والعوامل المساهمة والقرار الناتج.",
-     "التأكد من مراجعة الإدارة للتحليلات واعتمادها."
+     "تحديد كل متطلب في PCI DSS يحدد البنك وتيرة تنفيذه بنفسه.",
+     "إجراء وتوثيق تحليل مخاطر موجّه لكل من هذه المتطلبات.",
+     "تضمين الأصول والتهديدات والعوامل المساهمة والقرار الناتج في كل تحليل.",
+     "مراجعة الإدارة للتحليلات واعتمادها."
     ],
     "justification": "اختيار عدد مرات التنفيذ دون تحليل موثق يعني أن القرارات الأمنية مجرد تخمينات لا يمكن الدفاع عنها أمام المدققين أو الجهات الرقابية."
    }
@@ -181,11 +181,11 @@ window.AUDIT_DATA = {
     "Automated mechanism"
    ],
    "actions": [
-    "Obtain the awareness program and training materials.",
-    "Confirm phishing and social engineering topics are included.",
-    "Check training completion records for a sample of staff.",
-    "Review email security controls (filtering, link scanning, SPF/DKIM/DMARC).",
-    "Enhancement: Review results of any phishing simulation exercises."
+    "Implement a security awareness program with up-to-date training materials.",
+    "Include phishing and social engineering topics in the training.",
+    "Ensure all staff complete the training and keep completion records.",
+    "Deploy email security controls (filtering, link scanning, SPF/DKIM/DMARC).",
+    "Enhancement: Run phishing simulation exercises and act on the results."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -227,11 +227,11 @@ window.AUDIT_DATA = {
     "question": "هل يوجد برنامج رسمي للتوعية الأمنية يغطي التصيد الاحتيالي والهندسة الاجتماعية، وهل توجد آليات آلية لاكتشاف التصيد الاحتيالي وحماية الموظفين منه؟",
     "simple": "هل يتم تدريب الموظفين بانتظام على اكتشاف الرسائل المزيفة وحيل الاحتيال، وهل لدى البنك أدوات تلتقط الرسائل المزيفة تلقائياً قبل أن تصل إلى الموظفين؟",
     "actions": [
-     "الحصول على برنامج التوعية ومواد التدريب.",
-     "التأكد من تضمين موضوعات التصيد الاحتيالي والهندسة الاجتماعية.",
-     "التحقق من سجلات إتمام التدريب لعينة من الموظفين.",
-     "مراجعة ضوابط أمن البريد الإلكتروني (التصفية، فحص الروابط، SPF/DKIM/DMARC).",
-     "تحسين: مراجعة نتائج أي تمارين محاكاة للتصيد الاحتيالي."
+     "تطبيق برنامج للتوعية الأمنية بمواد تدريبية محدّثة.",
+     "تضمين موضوعي التصيد والهندسة الاجتماعية في التدريب.",
+     "ضمان إكمال جميع الموظفين للتدريب والاحتفاظ بسجلات الإكمال.",
+     "تطبيق ضوابط أمن البريد الإلكتروني (التصفية، فحص الروابط، SPF/DKIM/DMARC).",
+     "تحسين: تنفيذ تمارين محاكاة التصيد والتصرف بناءً على نتائجها."
     ],
     "justification": "موظفو البنوك أهداف رئيسية للتصيد الاحتيالي؛ ونقرة واحدة قد تمنح المهاجمين موطئ قدم داخل أنظمة الدفع."
    }
@@ -253,10 +253,10 @@ window.AUDIT_DATA = {
     "Privileges"
    ],
    "actions": [
-    "Obtain the documented access control model and role definitions.",
-    "Sample users and compare their actual permissions to their job role.",
-    "Check that privileged (admin) access is restricted to those who need it.",
-    "Confirm there is an approval workflow for granting access."
+    "Document an access control model with clear role definitions.",
+    "Limit each user's permissions to what their job role requires.",
+    "Restrict privileged (admin) access to those who need it.",
+    "Implement an approval workflow for granting access."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -291,10 +291,10 @@ window.AUDIT_DATA = {
     "question": "هل يوجد نموذج محدد للتحكم في الوصول يمنح المستخدمين الحد الأدنى فقط من الصلاحيات اللازمة لدورهم الوظيفي؟",
     "simple": "هل يحصل كل موظف على صلاحية الوصول إلى الأنظمة والبيانات التي يحتاجها فعلاً لعمله فقط، ولا شيء أكثر من ذلك؟",
     "actions": [
-     "الحصول على نموذج التحكم في الوصول الموثَّق وتعريفات الأدوار.",
-     "اختيار عينة من المستخدمين ومقارنة صلاحياتهم الفعلية بأدوارهم الوظيفية.",
-     "التحقق من أن صلاحيات المسؤولين (الصلاحيات المميزة) مقتصرة على من يحتاجها.",
-     "التأكد من وجود مسار اعتماد لمنح الصلاحيات."
+     "توثيق نموذج للتحكم في الوصول بتعريفات واضحة للأدوار.",
+     "قصر صلاحيات كل مستخدم على ما يتطلبه دوره الوظيفي.",
+     "قصر الوصول المميز (الإداري) على من يحتاج إليه.",
+     "تطبيق مسار موافقات لمنح صلاحيات الوصول."
     ],
     "justification": "الصلاحيات الزائدة تسمح لحساب مخترَق أو لموظف سيئ النية بالوصول إلى بيانات البطاقات والأنظمة الأساسية بما يتجاوز متطلبات العمل بكثير."
    }
@@ -315,10 +315,10 @@ window.AUDIT_DATA = {
     "Third party / vendor"
    ],
    "actions": [
-    "Obtain the last two access review records.",
-    "Confirm vendor and third-party accounts were included.",
-    "Check that inappropriate access found was removed.",
-    "Verify management sign-off on each review."
+    "Review all user access at least once every six months and record the results.",
+    "Include vendor and third-party accounts in every review.",
+    "Remove any inappropriate access found during the review.",
+    "Obtain management sign-off on each review."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -346,10 +346,10 @@ window.AUDIT_DATA = {
     "question": "هل تتم مراجعة جميع حسابات المستخدمين وصلاحيات الوصول، بما فيها حسابات الأطراف الخارجية والموردين، مرة كل ستة أشهر على الأقل مع إقرار من الإدارة؟",
     "simple": "مرتين في السنة على الأقل، هل يراجع أحد المديرين حسابات الجميع (بمن فيهم الموردون الخارجيون) ويتأكد أن كل شخص ما زال يحتاج الصلاحيات الممنوحة له؟",
     "actions": [
-     "الحصول على سجلات آخر مراجعتين للصلاحيات.",
-     "التأكد من تضمين حسابات الموردين والأطراف الخارجية.",
-     "التحقق من إزالة أي صلاحيات غير مناسبة تم اكتشافها.",
-     "التحقق من توقيع الإدارة على كل مراجعة."
+     "مراجعة جميع صلاحيات المستخدمين مرة كل ستة أشهر على الأقل وتوثيق النتائج.",
+     "تضمين حسابات الموردين والأطراف الثالثة في كل مراجعة.",
+     "إزالة أي صلاحيات غير مناسبة تكشفها المراجعة.",
+     "الحصول على اعتماد الإدارة لكل مراجعة."
     ],
     "justification": "تتراكم الصلاحيات مع تنقل الموظفين بين الأدوار؛ والمراجعات المنتظمة تكشف الحسابات التي لم تعد تتناسب مع الوظيفة."
    }
@@ -370,9 +370,9 @@ window.AUDIT_DATA = {
     "Cardholder data"
    ],
    "actions": [
-    "Pull user lists from key systems (core banking, card systems, servers).",
-    "Check for duplicate or unnamed accounts.",
-    "Confirm the onboarding process creates a unique ID per person."
+    "Assign a unique ID to every user on key systems (core banking, card systems, servers).",
+    "Remove or reassign duplicate and unnamed accounts.",
+    "Build unique ID creation into the onboarding process for every person."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -400,9 +400,9 @@ window.AUDIT_DATA = {
     "question": "هل يُخصَّص لكل مستخدم معرِّف فريد قبل أن يتمكن من الوصول إلى مكونات النظام أو بيانات حاملي البطاقات؟",
     "simple": "هل يحصل كل شخص على اسم دخول شخصي خاص به، بحيث يمكن تتبع كل إجراء وصولاً إلى شخص محدد؟",
     "actions": [
-     "استخراج قوائم المستخدمين من الأنظمة الرئيسية (النظام المصرفي الأساسي، أنظمة البطاقات، الخوادم).",
-     "البحث عن حسابات مكررة أو غير معروفة الهوية.",
-     "التأكد من أن إجراءات تعيين الموظفين الجدد تنشئ معرِّفاً فريداً لكل شخص."
+     "تخصيص معرّف فريد لكل مستخدم في الأنظمة الرئيسية (النظام المصرفي الأساسي، أنظمة البطاقات، الخوادم).",
+     "إزالة الحسابات المكررة وغير المسماة أو إعادة تخصيصها.",
+     "جعل إنشاء معرّف فريد لكل شخص جزءًا من إجراءات التعيين."
     ],
     "justification": "بدون معرِّفات فريدة لا يمكن ربط الإجراءات بشخص بعينه، وبالتالي لا يمكن التحقيق في الاحتيال أو سوء الاستخدام."
    }
@@ -421,10 +421,10 @@ window.AUDIT_DATA = {
     "Traceable"
    ],
    "actions": [
-    "Identify all shared/generic accounts on in-scope systems.",
-    "Check each has documented business justification and management approval.",
-    "Verify individual identity is confirmed before the shared account is used.",
-    "Confirm actions under the shared account can be traced to an individual."
+    "Identify all shared and generic accounts on in-scope systems and disable those not needed.",
+    "Document a business justification and management approval for each remaining shared account.",
+    "Verify each person's individual identity before they use a shared account.",
+    "Ensure every action under a shared account can be traced to an individual."
    ],
    "risk": "Medium",
    "urgency": "Within 1–2 weeks",
@@ -445,10 +445,10 @@ window.AUDIT_DATA = {
     "question": "هل تُستخدم المعرِّفات الجماعية أو المشتركة أو العامة فقط عند الضرورة وعلى سبيل الاستثناء، ولمدة محدودة، مع وجود مبرر واعتماد وإمكانية تتبعها إلى فرد بعينه؟",
     "simple": "هل يتم تجنب أسماء الدخول المشتركة (اسم مستخدم واحد يستخدمه عدة أشخاص)، وعند الحاجة الفعلية إليها، هل تكون مؤقتة ومعتمدة ويمكن تتبعها إلى الشخص الذي يستخدمها فعلاً؟",
     "actions": [
-     "حصر جميع الحسابات المشتركة/العامة على الأنظمة المشمولة بالنطاق.",
-     "التحقق من أن لكل منها مبرر عمل موثَّق واعتماداً من الإدارة.",
-     "التحقق من تأكيد هوية الفرد قبل استخدام الحساب المشترك.",
-     "التأكد من إمكانية تتبع الإجراءات المنفذة عبر الحساب المشترك إلى فرد بعينه."
+     "حصر جميع الحسابات المشتركة والعامة في الأنظمة داخل النطاق وتعطيل غير الضروري منها.",
+     "توثيق مبرر العمل وموافقة الإدارة لكل حساب مشترك متبقٍّ.",
+     "التحقق من هوية كل شخص قبل استخدامه للحساب المشترك.",
+     "ضمان إمكانية تتبع كل إجراء يتم عبر الحساب المشترك إلى شخص محدد."
     ],
     "justification": "الحسابات المشتركة تُخفي هوية من قام بكل إجراء، مما يُفشل المساءلة ويجعلها مغرية للمهاجمين."
    }
@@ -469,9 +469,9 @@ window.AUDIT_DATA = {
     "Inactive account"
    ],
    "actions": [
-    "Obtain a list of recent leavers from HR and check their accounts are disabled.",
-    "Run a report of accounts inactive for more than 90 days.",
-    "Confirm HR and IT have a linked off-boarding process."
+    "Disable leavers' accounts immediately when their employment or contract ends.",
+    "Disable or remove accounts that have been inactive for more than 90 days.",
+    "Link the HR and IT off-boarding processes."
    ],
    "risk": "High",
    "urgency": "Immediate",
@@ -506,9 +506,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم إلغاء صلاحيات المستخدمين الذين انتهت خدمتهم فوراً، وهل تُحذف الحسابات غير النشطة أو تُعطَّل خلال 90 يوماً؟",
     "simple": "عندما يغادر شخص ما البنك، هل يتم إيقاف صلاحياته فوراً، وهل يتم تعطيل الحسابات التي لم يستخدمها أحد منذ 90 يوماً؟",
     "actions": [
-     "الحصول على قائمة بالموظفين المغادرين مؤخراً من الموارد البشرية والتحقق من تعطيل حساباتهم.",
-     "استخراج تقرير بالحسابات غير النشطة لأكثر من 90 يوماً.",
-     "التأكد من وجود إجراء مترابط لإنهاء الخدمة بين الموارد البشرية وتقنية المعلومات."
+     "تعطيل حسابات المغادرين فورًا عند انتهاء عملهم أو عقدهم.",
+     "تعطيل أو إزالة الحسابات غير النشطة لأكثر من 90 يومًا.",
+     "ربط إجراءات إنهاء الخدمة بين الموارد البشرية وتقنية المعلومات."
     ],
     "justification": "الحسابات النشطة لموظفين سابقين طريق مباشر للوصول غير المصرح به، وغالباً من قِبل أشخاص يعرفون أنظمة البنك جيداً."
    }
@@ -529,9 +529,9 @@ window.AUDIT_DATA = {
     "Password complexity"
    ],
    "actions": [
-    "Review lockout settings on directory services and key applications.",
-    "Test a login with repeated wrong passwords on a test account.",
-    "Check password policy settings: minimum 12 characters (or 8 if unsupported), with numbers and letters."
+    "Configure account lockout on directory services and key applications.",
+    "Test that accounts lock after repeated wrong passwords.",
+    "Enforce a password policy of at least 12 characters (or 8 if unsupported), with numbers and letters."
    ],
    "risk": "Medium",
    "urgency": "Within 1–2 weeks",
@@ -566,9 +566,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم قفل معرِّفات المستخدمين بعد ما لا يزيد على 10 محاولات فاشلة لمدة 30 دقيقة على الأقل، وهل تستوفي كلمات المرور الحد الأدنى من الطول والتعقيد؟",
     "simple": "هل يقوم النظام بقفل الحساب بعد عدد كبير من كلمات المرور الخاطئة (لا يزيد على 10 محاولات)، ويُبقيه مقفلاً لمدة 30 دقيقة على الأقل، ويشترط كلمات مرور قوية؟",
     "actions": [
-     "مراجعة إعدادات القفل في خدمات الدليل والتطبيقات الرئيسية.",
-     "اختبار تسجيل الدخول بكلمات مرور خاطئة متكررة على حساب اختباري.",
-     "التحقق من إعدادات سياسة كلمات المرور: 12 حرفاً على الأقل (أو 8 إذا لم يدعم النظام ذلك)، مع أرقام وحروف."
+     "ضبط قفل الحسابات في خدمات الدليل والتطبيقات الرئيسية.",
+     "اختبار قفل الحسابات بعد تكرار إدخال كلمات مرور خاطئة.",
+     "فرض سياسة كلمات مرور لا تقل عن 12 خانة (أو 8 إذا لم يدعم النظام ذلك) تتضمن أرقامًا وحروفًا."
     ],
     "justification": "كلمات المرور الضعيفة والتخمين غير المحدود يتيحان هجمات القوة الغاشمة ورش كلمات المرور."
    }
@@ -591,9 +591,9 @@ window.AUDIT_DATA = {
     "Administrator"
    ],
    "actions": [
-    "Review MFA configuration for admin and user access to CDE systems.",
-    "Attempt a login without the second factor on a test account.",
-    "Check for accounts or systems excluded from MFA and their justification."
+    "Enforce MFA for all admin and user access to CDE systems.",
+    "Configure systems so that no login succeeds without the second factor.",
+    "Remove MFA exclusions, or formally document and approve any exception."
    ],
    "risk": "High",
    "urgency": "Immediate",
@@ -628,9 +628,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم فرض المصادقة متعددة العوامل على كل وصول غير مباشر (عبر الشبكة) إلى بيئة بيانات حاملي البطاقات (CDE)، بما في ذلك المسؤولون؟",
     "simple": "عندما يتصل الأشخاص، وخاصة مسؤولو تقنية المعلومات، بأنظمة بيانات البطاقات عبر الشبكة، هل يحتاجون إلى أكثر من كلمة مرور، مثل رمز يصل إلى هاتفهم؟",
     "actions": [
-     "مراجعة إعدادات المصادقة متعددة العوامل لوصول المسؤولين والمستخدمين إلى أنظمة CDE.",
-     "محاولة تسجيل الدخول دون العامل الثاني على حساب اختباري.",
-     "البحث عن حسابات أو أنظمة مستثناة من المصادقة متعددة العوامل والتحقق من مبرراتها."
+     "فرض المصادقة متعددة العوامل على كل وصول إداري أو للمستخدمين إلى أنظمة بيئة بيانات البطاقات.",
+     "ضبط الأنظمة بحيث لا ينجح أي تسجيل دخول دون العامل الثاني.",
+     "إلغاء استثناءات المصادقة متعددة العوامل، أو توثيق أي استثناء واعتماده رسميًا."
     ],
     "justification": "وإلا فإن كلمات المرور المسروقة وحدها ستمنح المهاجمين وصولاً مباشراً إلى بيانات البطاقات."
    }
@@ -651,9 +651,9 @@ window.AUDIT_DATA = {
     "CDE (cardholder data environment)"
    ],
    "actions": [
-    "List all remote access methods (VPN, remote desktop, vendor portals).",
-    "Confirm each requires MFA.",
-    "Check vendor remote access accounts specifically."
+    "Identify all remote access methods (VPN, remote desktop, vendor portals).",
+    "Enforce MFA on every remote access method.",
+    "Require MFA on all vendor remote access accounts."
    ],
    "risk": "High",
    "urgency": "Immediate",
@@ -681,9 +681,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم تطبيق المصادقة متعددة العوامل على كل وصول عن بُعد من خارج شبكة البنك قد يصل إلى بيئة CDE أو يؤثر عليها، بما في ذلك وصول الموردين؟",
     "simple": "كلما اتصل أي شخص، موظفاً كان أو مورداً، من خارج البنك (مثلاً من المنزل)، هل يحتاج إلى إثبات هوية ثانٍ إضافةً إلى كلمة المرور؟",
     "actions": [
-     "حصر جميع طرق الوصول عن بُعد (الشبكة الافتراضية الخاصة VPN، سطح المكتب البعيد، بوابات الموردين).",
-     "التأكد من أن كلاً منها يتطلب المصادقة متعددة العوامل.",
-     "التحقق تحديداً من حسابات الوصول عن بُعد الخاصة بالموردين."
+     "حصر جميع وسائل الوصول عن بُعد (VPN، سطح المكتب البعيد، بوابات الموردين).",
+     "فرض المصادقة متعددة العوامل على كل وسيلة وصول عن بُعد.",
+     "إلزام جميع حسابات الوصول عن بُعد الخاصة بالموردين بالمصادقة متعددة العوامل."
     ],
     "justification": "الوصول عن بُعد من أكثر نقاط الدخول شيوعاً في حوادث الاختراق؛ والمصادقة متعددة العوامل تمنع معظم الهجمات التي تستخدم بيانات دخول مسروقة."
    }
@@ -705,9 +705,9 @@ window.AUDIT_DATA = {
     "CDE (cardholder data environment)"
    ],
    "actions": [
-    "Walk through data centre/server room entry controls (badges, locks).",
-    "Review the process for issuing and revoking badges.",
-    "Compare badge access lists to current staff lists."
+    "Control entry to data centres and server rooms with badges and locks.",
+    "Implement a formal process for issuing and revoking badges.",
+    "Regularly reconcile badge access lists with current staff lists."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -742,9 +742,9 @@ window.AUDIT_DATA = {
     "question": "هل توجد ضوابط للدخول إلى المنشآت تقيّد الوصول المادي إلى أنظمة CDE، مع إجراءات لمنح صلاحيات الدخول المادي للموظفين وتعديلها وإلغائها؟",
     "simple": "هل الغرف التي تحتوي على أنظمة بيانات البطاقات مقفلة وخاضعة للرقابة (بطاقات دخول، حراس، إلخ)، وهل توجد آلية واضحة لمنح صلاحيات دخول المبنى وتعديلها وسحبها؟",
     "actions": [
-     "التجول لمعاينة ضوابط الدخول إلى مركز البيانات/غرفة الخوادم (بطاقات الدخول، الأقفال).",
-     "مراجعة إجراءات إصدار بطاقات الدخول وإلغائها.",
-     "مقارنة قوائم صلاحيات بطاقات الدخول بقوائم الموظفين الحاليين."
+     "التحكم في دخول مراكز البيانات وغرف الخوادم باستخدام البطاقات والأقفال.",
+     "تطبيق إجراء رسمي لإصدار بطاقات الدخول وإلغائها.",
+     "مطابقة قوائم صلاحيات الدخول بانتظام مع قوائم الموظفين الحاليين."
     ],
     "justification": "الوصول المادي يمكنه تجاوز ضوابط الشبكة بالكامل، على سبيل المثال بتوصيل جهاز بأحد الخوادم."
    }
@@ -767,9 +767,9 @@ window.AUDIT_DATA = {
     "Pulping"
    ],
    "actions": [
-    "Inspect where backup tapes, drives, and paper records are stored.",
-    "Review the destruction process and any vendor certificates.",
-    "Check that secure bins are locked before destruction."
+    "Store backup tapes, drives and paper records containing card data in secure locations.",
+    "Securely destroy media that is no longer needed and keep any vendor destruction certificates.",
+    "Keep bins holding material awaiting destruction locked."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -804,9 +804,9 @@ window.AUDIT_DATA = {
     "question": "هل جميع وسائط التخزين التي تحتوي على بيانات حاملي البطاقات مؤمَّنة مادياً، وهل يتم تقطيع المواد الورقية تقطيعاً متقاطعاً أو حرقها أو تحويلها إلى عجينة عند انتهاء الحاجة إليها؟",
     "simple": "هل يتم حفظ وحدات USB وأشرطة النسخ الاحتياطي والأوراق التي تحتوي على أرقام البطاقات في أماكن مقفلة، وهل يتم إتلاف الأوراق بشكل صحيح عند انتهاء الحاجة إليها؟",
     "actions": [
-     "معاينة أماكن تخزين أشرطة النسخ الاحتياطي ووحدات التخزين والسجلات الورقية.",
-     "مراجعة إجراءات الإتلاف وأي شهادات صادرة عن جهات الإتلاف.",
-     "التحقق من أن حاويات الإتلاف الآمنة مقفلة قبل الإتلاف."
+     "حفظ أشرطة النسخ الاحتياطي والأقراص والسجلات الورقية التي تحتوي على بيانات البطاقات في أماكن آمنة.",
+     "إتلاف الوسائط التي لم تعد مطلوبة بشكل آمن والاحتفاظ بشهادات الإتلاف من المورد إن وجدت.",
+     "إبقاء حاويات المواد المنتظرة للإتلاف مقفلة."
     ],
     "justification": "الوسائط والأوراق المفقودة أو المُلقاة طريقة بسيطة وغير تقنية لتسريب بيانات البطاقات."
    }
@@ -831,9 +831,9 @@ window.AUDIT_DATA = {
     "Port"
    ],
    "actions": [
-    "Obtain firewall configuration standards.",
-    "Export rulesets from key firewalls and compare to standards.",
-    "Check each allowed port/protocol has documented business justification and approval."
+    "Define and maintain firewall configuration standards.",
+    "Align the rulesets of all key firewalls with these standards.",
+    "Document a business justification and approval for each allowed port and protocol."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -868,9 +868,9 @@ window.AUDIT_DATA = {
     "question": "هل مجموعات قواعد ضوابط أمن الشبكة (الجدار الناري) محددة في معايير الإعداد، وهل جميع الخدمات والبروتوكولات والمنافذ المسموح بها معتمدة ولها حاجة عمل؟",
     "simple": "هل قواعد الجدار الناري مكتوبة في معيار رسمي، وهل كل نوع من حركة البيانات المسموح بمرورها معتمد ومطلوب لأغراض العمل؟",
     "actions": [
-     "الحصول على معايير إعداد الجدار الناري.",
-     "تصدير مجموعات القواعد من الجدران النارية الرئيسية ومقارنتها بالمعايير.",
-     "التحقق من أن لكل منفذ/بروتوكول مسموح به مبرر عمل موثَّقاً واعتماداً."
+     "وضع معايير لإعدادات الجدار الناري وتحديثها.",
+     "مواءمة قواعد جميع الجدران النارية الرئيسية مع هذه المعايير.",
+     "توثيق مبرر العمل والموافقة لكل منفذ وبروتوكول مسموح به."
     ],
     "justification": "المنافذ المفتوحة غير الضرورية تمنح المهاجمين طرقاً إضافية لدخول الشبكة."
    }
@@ -892,9 +892,9 @@ window.AUDIT_DATA = {
     "Deny by default"
    ],
    "actions": [
-    "Review inbound and outbound rules for the CDE.",
-    "Confirm a final \"deny all\" rule exists.",
-    "Check for overly broad \"any/any\" rules."
+    "Restrict inbound and outbound CDE traffic to what is necessary.",
+    "Add a final \"deny all\" rule to the CDE rulesets.",
+    "Remove or tighten overly broad \"any/any\" rules."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -929,9 +929,9 @@ window.AUDIT_DATA = {
     "question": "هل حركة البيانات الواردة والصادرة من وإلى بيئة CDE مقتصرة على ما هو ضروري فقط، مع رفض صريح لكل ما عداها؟",
     "simple": "هل حركة البيانات الداخلة إلى أنظمة بيانات البطاقات والخارجة منها مقتصرة على ما هو مطلوب فقط، مع حظر كل ما عدا ذلك؟",
     "actions": [
-     "مراجعة القواعد الواردة والصادرة الخاصة ببيئة CDE.",
-     "التأكد من وجود قاعدة أخيرة \"رفض الكل\".",
-     "البحث عن قواعد واسعة بشكل مفرط من نوع \"أي/أي\"."
+     "قصر حركة البيانات الداخلة إلى بيئة بيانات البطاقات والخارجة منها على الضروري.",
+     "إضافة قاعدة ختامية «رفض الكل» إلى قواعد بيئة بيانات البطاقات.",
+     "إزالة القواعد الواسعة من نوع «any/any» أو تضييقها."
     ],
     "justification": "تقييد حركة البيانات الصادرة يمنع المهاجمين أيضاً من إرسال بيانات البطاقات المسروقة إلى خارج الشبكة."
    }
@@ -952,9 +952,9 @@ window.AUDIT_DATA = {
     "Untrusted network"
    ],
    "actions": [
-    "Review the network diagram for connections to untrusted networks.",
-    "Confirm a firewall sits at every connection point.",
-    "Check for unmanaged internet connections (e.g., at branches)."
+    "Keep a network diagram that shows every connection to untrusted networks.",
+    "Place a firewall at every connection point with an untrusted network.",
+    "Remove or secure unmanaged internet connections (e.g., at branches)."
    ],
    "risk": "High",
    "urgency": "Immediate",
@@ -982,9 +982,9 @@ window.AUDIT_DATA = {
     "question": "هل تم تطبيق ضوابط أمن الشبكة بين الشبكات الموثوقة والشبكات غير الموثوقة مثل الإنترنت؟",
     "simple": "هل يوجد جدار ناري بين الشبكة الداخلية للبنك والإنترنت (وأي شبكة أخرى لا يتحكم فيها البنك)؟",
     "actions": [
-     "مراجعة مخطط الشبكة لتحديد الاتصالات بالشبكات غير الموثوقة.",
-     "التأكد من وجود جدار ناري عند كل نقطة اتصال.",
-     "البحث عن اتصالات إنترنت غير مُدارة (مثلاً في الفروع)."
+     "الاحتفاظ بمخطط للشبكة يوضح كل اتصال بالشبكات غير الموثوقة.",
+     "وضع جدار ناري عند كل نقطة اتصال بشبكة غير موثوقة.",
+     "إزالة أو تأمين اتصالات الإنترنت غير المُدارة (مثلًا في الفروع)."
     ],
     "justification": "أي مسار مباشر وغير مُرشَّح من الإنترنت إلى الأنظمة الداخلية يعرّض البنك للهجوم."
    }
@@ -1007,9 +1007,9 @@ window.AUDIT_DATA = {
     "SNMP"
    ],
    "actions": [
-    "Identify all wireless networks, including guest Wi-Fi in branches.",
-    "Confirm wireless traffic to the CDE is denied by default.",
-    "Check access point settings for default passwords and encryption keys."
+    "Maintain a list of all wireless networks, including guest Wi-Fi in branches.",
+    "Deny wireless traffic into the CDE by default.",
+    "Change default passwords and encryption keys on all access points."
    ],
    "risk": "Medium",
    "urgency": "Within 1–2 weeks",
@@ -1037,9 +1037,9 @@ window.AUDIT_DATA = {
     "question": "هل تم تركيب جدران نارية بين جميع الشبكات اللاسلكية وبيئة CDE، وهل تم تغيير الإعدادات الافتراضية للمصنّع للشبكات اللاسلكية (المفاتيح، كلمات المرور، SNMP) عند التركيب؟",
     "simple": "هل شبكة الواي فاي مفصولة عن أنظمة بيانات البطاقات بجدار ناري، وهل تم تغيير كلمات المرور والإعدادات المضبوطة من المصنع عند تركيبها؟",
     "actions": [
-     "حصر جميع الشبكات اللاسلكية، بما فيها شبكات الواي فاي المخصصة للضيوف في الفروع.",
-     "التأكد من أن حركة البيانات اللاسلكية إلى بيئة CDE مرفوضة افتراضياً.",
-     "فحص إعدادات نقاط الوصول بحثاً عن كلمات مرور ومفاتيح تشفير افتراضية."
+     "الاحتفاظ بقائمة بجميع الشبكات اللاسلكية، بما فيها شبكة الضيوف في الفروع.",
+     "حظر حركة البيانات اللاسلكية إلى بيئة بيانات البطاقات بشكل افتراضي.",
+     "تغيير كلمات المرور ومفاتيح التشفير الافتراضية في جميع نقاط الوصول."
     ],
     "justification": "إشارات الشبكات اللاسلكية تصل إلى خارج المبنى؛ والإعدادات الافتراضية معروفة للعامة ويسهل استغلالها."
    }
@@ -1060,9 +1060,9 @@ window.AUDIT_DATA = {
     "CDE (cardholder data environment)"
    ],
    "actions": [
-    "Obtain the latest segmentation penetration test report.",
-    "Confirm it covered all segmentation methods in use.",
-    "Check that any failures were fixed and retested."
+    "Conduct penetration testing of network segmentation at the required intervals.",
+    "Ensure testing covers all segmentation methods in use.",
+    "Fix any segmentation failures and retest to confirm the fix."
    ],
    "risk": "High",
    "urgency": "Within 1–3 months",
@@ -1090,9 +1090,9 @@ window.AUDIT_DATA = {
     "question": "إذا كان تقسيم الشبكة مستخدماً لعزل بيئة CDE، فهل تخضع ضوابط التقسيم لاختبار الاختراق مرة كل 12 شهراً على الأقل وبعد أي تغييرات؟",
     "simple": "إذا كان البنك يضع أنظمة بيانات البطاقات في جزء منفصل ومعزول من الشبكة، فهل يستعين بخبراء لمحاولة اختراق هذا العزل مرة في السنة على الأقل وبعد أي تغيير؟",
     "actions": [
-     "الحصول على أحدث تقرير لاختبار اختراق التقسيم.",
-     "التأكد من أنه غطى جميع أساليب التقسيم المستخدمة.",
-     "التحقق من إصلاح أي إخفاقات وإعادة اختبارها."
+     "إجراء اختبار اختراق لتجزئة الشبكة في المواعيد المطلوبة.",
+     "ضمان أن يشمل الاختبار جميع أساليب التجزئة المستخدمة.",
+     "معالجة أي إخفاق في التجزئة وإعادة الاختبار للتأكد من المعالجة."
     ],
     "justification": "إذا فشل التقسيم دون أن يلاحظ أحد، تصبح الشبكة بأكملها ضمن النطاق ويمكن الوصول إلى بيانات البطاقات من أي مكان."
    }
@@ -1115,9 +1115,9 @@ window.AUDIT_DATA = {
     "PCI DSS"
    ],
    "actions": [
-    "Obtain the asset inventory.",
-    "Pick systems seen during the audit and check they appear in the inventory.",
-    "Confirm who owns the inventory and how often it is updated."
+    "Maintain an inventory of all in-scope systems.",
+    "Add any missing systems and keep the inventory complete.",
+    "Assign an inventory owner and set how often it is updated."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -1152,9 +1152,9 @@ window.AUDIT_DATA = {
     "question": "هل توجد قائمة جرد محدَّثة لجميع مكونات النظام المشمولة بنطاق PCI DSS، مع وصف لوظيفة كل منها؟",
     "simple": "هل لدى البنك قائمة كاملة ومحدَّثة بجميع الأجهزة والبرامج المرتبطة ببيانات البطاقات، مع ملاحظة توضح وظيفة كل منها؟",
     "actions": [
-     "الحصول على قائمة جرد الأصول.",
-     "اختيار أنظمة تمت مشاهدتها أثناء التدقيق والتحقق من ظهورها في القائمة.",
-     "التأكد من الجهة المسؤولة عن القائمة وعدد مرات تحديثها."
+     "الاحتفاظ بجرد لجميع الأنظمة داخل النطاق.",
+     "إضافة أي أنظمة ناقصة والحفاظ على اكتمال الجرد.",
+     "تعيين مسؤول عن الجرد وتحديد وتيرة تحديثه."
     ],
     "justification": "لا يمكنك حماية أنظمة لا تعرف بوجودها؛ والأنظمة غير المعروفة عادةً ما تكون غير محدَّثة."
    }
@@ -1175,9 +1175,9 @@ window.AUDIT_DATA = {
     "CIS Benchmarks"
    ],
    "actions": [
-    "Obtain hardening standards for servers, databases, and network devices.",
-    "Check they reference an industry hardening source.",
-    "Sample systems and compare settings to the standard."
+    "Define hardening standards for servers, databases and network devices.",
+    "Base the standards on a recognised industry hardening source.",
+    "Configure all systems according to the standards and correct any deviations."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -1205,9 +1205,9 @@ window.AUDIT_DATA = {
     "question": "هل تم وضع معايير إعداد وتطبيقها والمحافظة عليها لجميع مكونات النظام، بما يتوافق مع معايير التحصين المعتمدة في القطاع (مثل CIS Benchmarks)؟",
     "simple": "هل لدى البنك قواعد مكتوبة لـ\"الإعداد الآمن\" لكل نوع من الأنظمة، مبنية على أدلة معترف بها في القطاع، وهل يتم تطبيقها فعلاً؟",
     "actions": [
-     "الحصول على معايير التحصين للخوادم وقواعد البيانات وأجهزة الشبكة.",
-     "التحقق من أنها تستند إلى مرجع تحصين معتمد في القطاع.",
-     "اختيار عينة من الأنظمة ومقارنة إعداداتها بالمعيار."
+     "وضع معايير تحصين للخوادم وقواعد البيانات وأجهزة الشبكة.",
+     "بناء المعايير على مرجع تحصين معتمد في المجال.",
+     "ضبط جميع الأنظمة وفق المعايير وتصحيح أي انحرافات."
     ],
     "justification": "التثبيتات الافتراضية غالباً ما تحتوي على خدمات غير ضرورية وإعدادات ضعيفة يعرف المهاجمون كيف يستغلونها."
    }
@@ -1226,9 +1226,9 @@ window.AUDIT_DATA = {
     "Password complexity"
    ],
    "actions": [
-    "List default accounts on key systems (e.g., admin, sa, root).",
-    "Attempt default credentials on a sample of devices.",
-    "Confirm the build process removes or changes defaults."
+    "Identify default accounts on key systems (e.g., admin, sa, root).",
+    "Change default passwords and disable or remove unneeded default accounts.",
+    "Make changing or removing defaults a mandatory step in the system build process."
    ],
    "risk": "High",
    "urgency": "Immediate",
@@ -1249,9 +1249,9 @@ window.AUDIT_DATA = {
     "question": "هل تم تعطيل الحسابات الافتراضية للمصنّع، أو تغيير كلمات مرورها الافتراضية وفقاً للمتطلب 8.3.6؟",
     "simple": "هل تم إيقاف الحسابات المدمجة التي تأتي مع الأنظمة الجديدة، أو استبدال كلمات مرورها المضبوطة من المصنع بكلمات مرور قوية؟",
     "actions": [
-     "حصر الحسابات الافتراضية على الأنظمة الرئيسية (مثل admin وsa وroot).",
-     "تجربة بيانات الدخول الافتراضية على عينة من الأجهزة.",
-     "التأكد من أن إجراءات بناء الأنظمة تزيل الإعدادات الافتراضية أو تغيّرها."
+     "حصر الحسابات الافتراضية في الأنظمة الرئيسية (مثل admin وsa وroot).",
+     "تغيير كلمات المرور الافتراضية وتعطيل أو إزالة الحسابات الافتراضية غير الضرورية.",
+     "جعل تغيير الإعدادات الافتراضية أو إزالتها خطوة إلزامية عند تجهيز الأنظمة."
     ],
     "justification": "أسماء المستخدمين وكلمات المرور الافتراضية منشورة على الإنترنت، وهي من أول ما يجربه المهاجمون."
    }
@@ -1272,9 +1272,9 @@ window.AUDIT_DATA = {
     "Rollback"
    ],
    "actions": [
-    "Sample recent changes from the change management system.",
-    "Check each has a description, security impact, approval, and test evidence.",
-    "Confirm rollback procedures exist."
+    "Manage all production changes through a formal change management system.",
+    "Record a description, security impact, approval and test evidence for every change.",
+    "Prepare rollback procedures for changes."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -1302,9 +1302,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم توثيق التغييرات على أنظمة الإنتاج وتقييم أثرها الأمني واعتمادها واختبارها، وهل تتضمن إجراءات للتراجع؟",
     "simple": "قبل تغيير نظام يعمل فعلياً، هل يتم توثيق التغيير وفحص مخاطره الأمنية واعتماده واختباره، وهل توجد خطة للتراجع عنه إذا حدث خطأ؟",
     "actions": [
-     "اختيار عينة من التغييرات الأخيرة من نظام إدارة التغيير.",
-     "التحقق من أن لكل منها وصفاً وتقييماً للأثر الأمني واعتماداً ودليلاً على الاختبار.",
-     "التأكد من وجود إجراءات للتراجع."
+     "إدارة جميع تغييرات بيئة الإنتاج عبر نظام رسمي لإدارة التغيير.",
+     "توثيق الوصف والأثر الأمني والموافقة ودليل الاختبار لكل تغيير.",
+     "إعداد إجراءات التراجع عن التغييرات."
     ],
     "justification": "التغييرات غير المنضبطة قد تفتح ثغرات في الجدار الناري أو تعطّل الضوابط الأمنية دون أن يلاحظ أحد."
    }
@@ -1325,9 +1325,9 @@ window.AUDIT_DATA = {
     "Risk ranking"
    ],
    "actions": [
-    "Review the process for monitoring vulnerability sources.",
-    "Check how vulnerabilities are ranked (e.g., critical/high/medium).",
-    "Sample recent vulnerabilities and trace them through the process."
+    "Monitor recognised sources for new security vulnerabilities.",
+    "Rank each vulnerability by risk (e.g., critical, high, medium).",
+    "Track every identified vulnerability through to resolution."
    ],
    "risk": "Medium",
    "urgency": "Within 1–2 weeks",
@@ -1355,9 +1355,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم تحديد الثغرات الأمنية الجديدة من مصادر القطاع (مثل تنبيهات CERT) وتعيين تصنيف للمخاطر لكل منها؟",
     "simple": "هل يتابع فريق الأمن مصادر تنبيهات موثوقة لمعرفة نقاط الضعف الجديدة، ويقيّم مدى خطورة كل منها على البنك؟",
     "actions": [
-     "مراجعة إجراءات متابعة مصادر الثغرات.",
-     "التحقق من طريقة تصنيف الثغرات (مثلاً: حرجة/عالية/متوسطة).",
-     "اختيار عينة من الثغرات الحديثة وتتبعها خلال الإجراء."
+     "متابعة المصادر المعتمدة لرصد الثغرات الأمنية الجديدة.",
+     "تصنيف كل ثغرة حسب درجة خطورتها (مثل حرجة، عالية، متوسطة).",
+     "متابعة كل ثغرة مكتشفة حتى معالجتها."
     ],
     "justification": "تصنيف المخاطر يحدد مدى سرعة تطبيق التحديثات؛ وبدونه قد تنتظر المشكلات الحرجة في الطابور."
    }
@@ -1378,9 +1378,9 @@ window.AUDIT_DATA = {
     "Risk ranking"
    ],
    "actions": [
-    "Obtain patch reports for in-scope systems.",
-    "Check critical patches against the one-month deadline.",
-    "Identify systems that are end-of-life or cannot be patched."
+    "Maintain patch status reporting for all in-scope systems.",
+    "Install critical patches within one month of release.",
+    "Replace, upgrade or protect systems that are end-of-life or cannot be patched."
    ],
    "risk": "High",
    "urgency": "Immediate",
@@ -1408,9 +1408,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم تثبيت التحديثات الأمنية الحرجة خلال شهر واحد من صدورها، والتحديثات الأخرى ضمن إطار زمني مبني على المخاطر؟",
     "simple": "هل يتم تثبيت أخطر الإصلاحات الأمنية الصادرة عن مصنّعي البرامج خلال شهر واحد، والإصلاحات الأخرى وفق جدول معقول مبني على المخاطر؟",
     "actions": [
-     "الحصول على تقارير التحديثات للأنظمة المشمولة بالنطاق.",
-     "مقارنة التحديثات الحرجة بالموعد النهائي المحدد بشهر واحد.",
-     "تحديد الأنظمة المنتهية الدعم أو التي لا يمكن تحديثها."
+     "إعداد تقارير بحالة التحديثات الأمنية لجميع الأنظمة داخل النطاق.",
+     "تثبيت التحديثات الحرجة خلال شهر من إصدارها.",
+     "استبدال أو ترقية أو حماية الأنظمة المنتهية الدعم أو التي يتعذر تحديثها."
     ],
     "justification": "معظم الاختراقات تستغل ثغرات معروفة كان لها تحديث متاح بالفعل."
    }
@@ -1433,9 +1433,9 @@ window.AUDIT_DATA = {
     "Rescan"
    ],
    "actions": [
-    "Obtain the last four quarters of internal and external scan reports.",
-    "Confirm external scans were done by an Approved Scanning Vendor (ASV).",
-    "Check high/critical findings were fixed and confirmed by rescans."
+    "Run internal and external vulnerability scans at least every three months and keep the reports.",
+    "Use an Approved Scanning Vendor (ASV) for external scans.",
+    "Fix high and critical findings and rescan to confirm."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -1470,9 +1470,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم إجراء فحوصات الثغرات الداخلية والخارجية (عبر ASV) مرة كل ثلاثة أشهر على الأقل، مع معالجة النتائج عالية الخطورة/الحرجة وإعادة الفحص؟",
     "simple": "كل ثلاثة أشهر، هل يفحص البنك أنظمته بحثاً عن نقاط الضعف المعروفة من الداخل والخارج، ويُصلح الخطيرة منها، ثم يعيد الفحص للتأكد من إصلاحها؟",
     "actions": [
-     "الحصول على تقارير الفحص الداخلي والخارجي لآخر أربعة أرباع.",
-     "التأكد من أن الفحوصات الخارجية أجراها مورد فحص معتمد (ASV).",
-     "التحقق من إصلاح النتائج العالية/الحرجة وتأكيد ذلك بإعادة الفحص."
+     "إجراء فحص الثغرات الداخلي والخارجي كل ثلاثة أشهر على الأقل والاحتفاظ بالتقارير.",
+     "الاستعانة بمورد فحص معتمد (ASV) لإجراء الفحوصات الخارجية.",
+     "معالجة الملاحظات العالية والحرجة وإعادة الفحص للتأكد."
     ],
     "justification": "الفحص المنتظم يكتشف نقاط الضعف قبل أن يكتشفها المهاجمون؛ والفجوات في الجدول الزمني تترك نقاطاً عمياء."
    }
@@ -1493,9 +1493,9 @@ window.AUDIT_DATA = {
     "CDE (cardholder data environment)"
    ],
    "actions": [
-    "Obtain the penetration testing methodology.",
-    "Confirm it covers internal, external, network, and application layers.",
-    "Review the latest test report and remediation status."
+    "Document a penetration testing methodology.",
+    "Cover internal, external, network and application layers in testing.",
+    "Remediate the findings from each test and track them to closure."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -1516,9 +1516,9 @@ window.AUDIT_DATA = {
     "question": "هل توجد منهجية موثقة لاختبار الاختراق تغطي كامل محيط بيئة CDE والأنظمة الحرجة، من داخل الشبكة وخارجها؟",
     "simple": "هل لدى البنك خطة مكتوبة توضح كيف يختبر المخترقون الأخلاقيون المتعاقَد معهم دفاعاته، تغطي الهجمات من الإنترنت ومن داخل البنك؟",
     "actions": [
-     "الحصول على منهجية اختبار الاختراق.",
-     "التأكد من أنها تغطي الطبقات الداخلية والخارجية وطبقة الشبكة وطبقة التطبيقات.",
-     "مراجعة أحدث تقرير اختبار وحالة المعالجة."
+     "توثيق منهجية لاختبار الاختراق.",
+     "شمول الاختبار للطبقات الداخلية والخارجية والشبكية وطبقة التطبيقات.",
+     "معالجة نتائج كل اختبار ومتابعتها حتى إغلاقها."
     ],
     "justification": "اختبارات الاختراق تُظهر ما إذا كانت الضوابط توقف مهاجماً حقيقياً فعلاً، وليس فقط ما إذا كانت موجودة على الورق."
    }
@@ -1539,9 +1539,9 @@ window.AUDIT_DATA = {
     "System components"
    ],
    "actions": [
-    "Obtain the anti-malware console report of protected devices.",
-    "Compare it to the asset inventory to find unprotected systems.",
-    "Review the evaluation for any systems excluded."
+    "Deploy anti-malware on all systems at risk from malware.",
+    "Reconcile protected devices with the asset inventory and protect any that are missing.",
+    "Periodically evaluate and document the risk for any system without anti-malware."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -1569,9 +1569,9 @@ window.AUDIT_DATA = {
     "question": "هل تم تثبيت حل لمكافحة البرمجيات الخبيثة على جميع مكونات النظام، باستثناء تلك التي تم تقييمها رسمياً بأنها غير معرضة للخطر؟",
     "simple": "هل توجد حماية من نوع مضاد الفيروسات على جميع الأنظمة، وإذا كان نظام ما لا يملكها، فهل تمت مراجعة رسمية تثبت أنه غير معرض للخطر؟",
     "actions": [
-     "الحصول على تقرير لوحة تحكم مكافحة البرمجيات الخبيثة بالأجهزة المحمية.",
-     "مقارنته بقائمة جرد الأصول لاكتشاف الأنظمة غير المحمية.",
-     "مراجعة التقييم الخاص بأي أنظمة مستثناة."
+     "تثبيت برامج مكافحة البرمجيات الخبيثة على جميع الأنظمة المعرضة لخطرها.",
+     "مطابقة الأجهزة المحمية مع جرد الأصول وحماية الأجهزة غير المشمولة.",
+     "تقييم وتوثيق مخاطر أي نظام بلا برنامج مكافحة بشكل دوري."
     ],
     "justification": "البرمجيات الخبيثة مثل برامج الفدية وبرامج سرقة بيانات البطاقات سبب رئيسي لحوادث الاختراق في القطاع المالي."
    }
@@ -1592,8 +1592,8 @@ window.AUDIT_DATA = {
    ],
    "actions": [
     "Identify all public-facing web applications (online banking, payment pages).",
-    "Confirm a WAF or equivalent protects each.",
-    "Check it is in blocking mode or that alerts are investigated immediately."
+    "Protect each one with a WAF or equivalent automated solution.",
+    "Set the solution to block attacks, or investigate its alerts immediately."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -1614,9 +1614,9 @@ window.AUDIT_DATA = {
     "question": "هل يوجد حل تقني آلي (مثل جدار حماية تطبيقات الويب) أمام تطبيقات الويب العامة، يعمل بشكل فعّال ويسجّل الأحداث ويمنع الهجمات أو ينبّه إليها؟",
     "simple": "هل يوجد مرشِّح حماية أمام مواقع البنك العامة يكتشف هجمات الويب ويمنعها تلقائياً، وهل هو مُفعَّل ويحتفظ بسجلات؟",
     "actions": [
-     "حصر جميع تطبيقات الويب العامة (الخدمات المصرفية عبر الإنترنت، صفحات الدفع).",
-     "التأكد من أن WAF أو ما يعادله يحمي كلاً منها.",
-     "التحقق من أنه يعمل في وضع المنع أو أن التنبيهات يتم التحقيق فيها فوراً."
+     "حصر جميع تطبيقات الويب المتاحة للعموم (الخدمات المصرفية عبر الإنترنت، صفحات الدفع).",
+     "حماية كل تطبيق بجدار حماية تطبيقات الويب (WAF) أو حل آلي مماثل.",
+     "ضبط الحل على حظر الهجمات، أو التحقيق في تنبيهاته فورًا."
     ],
     "justification": "مواقع الخدمات المصرفية عبر الإنترنت ومواقع الدفع تواجه هجمات آلية مستمرة من الإنترنت."
    }
@@ -1637,9 +1637,9 @@ window.AUDIT_DATA = {
     "Inventory"
    ],
    "actions": [
-    "Obtain the inventory of scripts on payment pages.",
-    "Check each has a business justification.",
-    "Review how integrity is assured (e.g., Subresource Integrity, Content Security Policy)."
+    "Maintain an inventory of all scripts on payment pages.",
+    "Authorize each script and document its business justification.",
+    "Assure script integrity (e.g., Subresource Integrity, Content Security Policy)."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -1660,9 +1660,9 @@ window.AUDIT_DATA = {
     "question": "هل جميع البرامج النصية التي يتم تحميلها في صفحات الدفع معتمدة، ويتم التحقق من سلامتها، ومدرجة في قائمة جرد مع مبرر لوجودها؟",
     "simple": "في صفحات الويب التي يُدخل فيها العملاء بيانات بطاقاتهم، هل كل جزء من الكود يعمل في الصفحة معتمد، ويتم فحصه للتأكد من عدم التلاعب به، ومدرج في قائمة مع سبب وجوده؟",
     "actions": [
-     "الحصول على قائمة جرد البرامج النصية في صفحات الدفع.",
-     "التحقق من أن لكل منها مبرر عمل.",
-     "مراجعة كيفية ضمان السلامة (مثل Subresource Integrity وContent Security Policy)."
+     "الاحتفاظ بجرد لجميع البرامج النصية في صفحات الدفع.",
+     "اعتماد كل برنامج نصي وتوثيق مبرر العمل له.",
+     "ضمان سلامة البرامج النصية (مثل Subresource Integrity وContent Security Policy)."
     ],
     "justification": "البرامج النصية الخبيثة التي يتم حقنها في صفحات الدفع (\"السرقة الإلكترونية للبطاقات\") تسرق بيانات البطاقات أثناء كتابة العملاء لها."
    }
@@ -1683,9 +1683,9 @@ window.AUDIT_DATA = {
     "Secure disposal"
    ],
    "actions": [
-    "Obtain the data retention and disposal policy.",
-    "Identify all locations where card data is stored.",
-    "Check that data past its retention period is securely deleted."
+    "Establish a data retention and disposal policy.",
+    "Identify and record all locations where card data is stored.",
+    "Securely delete card data that has passed its retention period."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -1713,9 +1713,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم الحد من بيانات الحسابات المخزنة إلى أدنى حد من خلال سياسات للاحتفاظ بالبيانات والتخلص منها تغطي جميع الأماكن التي تُخزَّن فيها؟",
     "simple": "هل يحتفظ البنك ببيانات البطاقات فقط طالما كان يحتاجها فعلاً، ثم يحذفها بشكل آمن بعد ذلك، أينما كانت مخزنة؟",
     "actions": [
-     "الحصول على سياسة الاحتفاظ بالبيانات والتخلص منها.",
-     "تحديد جميع الأماكن التي تُخزَّن فيها بيانات البطاقات.",
-     "التحقق من الحذف الآمن للبيانات التي تجاوزت مدة الاحتفاظ بها."
+     "وضع سياسة للاحتفاظ بالبيانات وإتلافها.",
+     "تحديد وتسجيل جميع مواقع تخزين بيانات البطاقات.",
+     "حذف بيانات البطاقات التي تجاوزت مدة الاحتفاظ بشكل آمن."
     ],
     "justification": "البيانات غير المخزنة لا يمكن سرقتها؛ والبيانات القديمة تزيد من أثر أي اختراق."
    }
@@ -1738,9 +1738,9 @@ window.AUDIT_DATA = {
     "Encryption"
    ],
    "actions": [
-    "Review data flows for authorization processes.",
-    "Search databases and logs for CVV or track data.",
-    "Confirm the data is made unrecoverable after authorization."
+    "Map the data flows of authorization processes to find where sensitive authentication data is handled.",
+    "Remove any CVV or track data stored in databases and logs after authorization.",
+    "Make sensitive authentication data unrecoverable once authorization is complete."
    ],
    "risk": "High",
    "urgency": "Immediate",
@@ -1761,9 +1761,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم التأكد من عدم تخزين بيانات المصادقة الحساسة (بيانات الشريط الكاملة، رمز CVV، الرقم السري PIN) بعد التفويض، حتى لو كانت مشفرة؟",
     "simple": "بعد الموافقة على عملية الدفع، هل يتأكد البنك من أنه لا يحتفظ أبداً بالبيانات شديدة السرية للبطاقة (مثل رمز الأمان أو الرقم السري)، ولا حتى بشكل مشفر؟",
     "actions": [
-     "مراجعة مسارات البيانات في عمليات التفويض.",
-     "البحث في قواعد البيانات والسجلات عن رمز CVV أو بيانات الشريط.",
-     "التأكد من جعل البيانات غير قابلة للاسترجاع بعد التفويض."
+     "رسم تدفقات البيانات في عمليات التفويض لتحديد مواضع معالجة بيانات المصادقة الحساسة.",
+     "إزالة أي رموز CVV أو بيانات مسار مخزنة في قواعد البيانات والسجلات بعد التفويض.",
+     "جعل بيانات المصادقة الحساسة غير قابلة للاسترجاع بعد اكتمال التفويض."
     ],
     "justification": "تخزين رمز CVV أو بيانات الشريط يتيح للمجرمين صنع بطاقات مزورة، وهو محظور تماماً."
    }
@@ -1783,9 +1783,9 @@ window.AUDIT_DATA = {
     "BIN (bank identification number)"
    ],
    "actions": [
-    "Review screens in customer service and back-office systems.",
-    "Check which roles can see the full PAN.",
-    "Confirm each role with full-PAN access has a documented business need."
+    "Mask card numbers on customer service and back-office screens.",
+    "Restrict full PAN visibility to specific authorized roles.",
+    "Document the business need for each role with full PAN access."
    ],
    "risk": "Medium",
    "urgency": "Within 1–2 weeks",
@@ -1806,9 +1806,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم إخفاء رقم البطاقة (PAN) جزئياً عند عرضه، بحيث لا يرى أكثر من رقم BIN وآخر أربعة أرقام إلا الموظفون الذين لديهم حاجة عمل؟",
     "simple": "عندما تظهر أرقام البطاقات على الشاشات أو في التقارير، هل يتم إخفاء جزء منها بحيث لا يظهر أكثر من أول ستة أرقام وآخر أربعة، ما لم يكن الموظف بحاجة فعلية لرؤية المزيد؟",
     "actions": [
-     "مراجعة الشاشات في أنظمة خدمة العملاء والعمليات المساندة.",
-     "التحقق من الأدوار التي يمكنها رؤية رقم PAN كاملاً.",
-     "التأكد من أن لكل دور لديه صلاحية رؤية الرقم كاملاً حاجة عمل موثَّقة."
+     "إخفاء أرقام البطاقات في شاشات خدمة العملاء والأنظمة الإدارية.",
+     "قصر عرض رقم البطاقة الكامل على أدوار محددة ومصرح لها.",
+     "توثيق حاجة العمل لكل دور يطّلع على رقم البطاقة الكامل."
     ],
     "justification": "الإخفاء الجزئي يحدّ من تعرض البيانات للموظفين الداخليين ومن الاطلاع العَرَضي على أرقام البطاقات الكاملة."
    }
@@ -1832,9 +1832,9 @@ window.AUDIT_DATA = {
     "Encryption"
    ],
    "actions": [
-    "Identify all databases and files storing PAN.",
-    "Inspect a sample to confirm PAN is not readable.",
-    "Check that hashed and truncated versions cannot be combined to rebuild the PAN."
+    "Identify all databases and files that store PAN.",
+    "Render stored PAN unreadable wherever it is kept.",
+    "Prevent hashed and truncated versions from being combined to rebuild the PAN."
    ],
    "risk": "High",
    "urgency": "Immediate",
@@ -1862,9 +1862,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم جعل رقم PAN غير قابل للقراءة أينما تم تخزينه، باستخدام التجزئة القوية أو الاقتطاع أو الرموز البديلة أو التشفير القوي؟",
     "simple": "أينما تم حفظ أرقام البطاقات، هل يتم تشفيرها أو اقتطاعها أو استبدالها، بحيث لا يستطيع اللص الذي يسرق البيانات قراءتها؟",
     "actions": [
-     "تحديد جميع قواعد البيانات والملفات التي تخزن رقم PAN.",
-     "فحص عينة للتأكد من أن رقم PAN غير قابل للقراءة.",
-     "التحقق من عدم إمكانية دمج النسخ المجزأة والمقتطعة لإعادة بناء رقم PAN."
+     "حصر جميع قواعد البيانات والملفات التي تخزن أرقام البطاقات.",
+     "جعل أرقام البطاقات المخزنة غير قابلة للقراءة أينما وجدت.",
+     "منع الجمع بين النسخ المجزأة (Hash) والمبتورة لإعادة بناء رقم البطاقة."
     ],
     "justification": "إذا سُرقت قاعدة بيانات، فإن أرقام البطاقات المقروءة تعني احتيالاً فورياً وعقوبات تنظيمية."
    }
@@ -1884,9 +1884,9 @@ window.AUDIT_DATA = {
     "Key custodian"
    ],
    "actions": [
-    "Review the key management procedures.",
-    "Check the list of key custodians.",
-    "Confirm keys are stored separately from the data they protect (e.g., in an HSM)."
+    "Document and follow key management procedures.",
+    "Limit key access to a minimum number of named key custodians.",
+    "Store keys securely and separately from the data they protect (e.g., in an HSM)."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -1914,9 +1914,9 @@ window.AUDIT_DATA = {
     "question": "هل توجد إجراءات لحماية مفاتيح التشفير، مع حصر الوصول إليها في أقل عدد ممكن من الأمناء وتخزين المفاتيح بشكل آمن؟",
     "simple": "هل المفاتيح السرية المستخدمة لحماية بيانات البطاقات محفوظة بأمان، ومخزنة بشكل آمن، ولا يمكن الوصول إليها إلا لأقل عدد ممكن من الأشخاص الموثوقين؟",
     "actions": [
-     "مراجعة إجراءات إدارة المفاتيح.",
-     "التحقق من قائمة أمناء المفاتيح.",
-     "التأكد من تخزين المفاتيح بشكل منفصل عن البيانات التي تحميها (مثلاً في وحدة أمان الأجهزة HSM)."
+     "توثيق إجراءات إدارة المفاتيح والالتزام بها.",
+     "قصر الوصول إلى المفاتيح على أقل عدد ممكن من أمناء المفاتيح المحددين بالاسم.",
+     "تخزين المفاتيح بأمان وبشكل منفصل عن البيانات التي تحميها (مثلًا في وحدة HSM)."
     ],
     "justification": "التشفير بلا فائدة إذا تمكن المهاجمون من الحصول على المفاتيح."
    }
@@ -1938,9 +1938,9 @@ window.AUDIT_DATA = {
     "TLS"
    ],
    "actions": [
-    "Identify all places where card data is transmitted over public networks.",
-    "Check TLS versions and cipher settings.",
-    "Confirm certificates are valid and not expired."
+    "Identify all points where card data is transmitted over public networks.",
+    "Use strong TLS versions and cipher settings and disable weak ones.",
+    "Keep certificates valid and renew them before they expire."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -1968,9 +1968,9 @@ window.AUDIT_DATA = {
     "question": "هل يُستخدم تشفير قوي لحماية أرقام البطاقات المرسلة عبر الشبكات العامة المفتوحة، مع قبول المفاتيح الموثوقة والشهادات الصالحة فقط؟",
     "simple": "عندما تنتقل أرقام البطاقات عبر الإنترنت أو الشبكات العامة الأخرى، هل يتم إرسالها عبر اتصال آمن ومشفر لا يقبل إلا شهادات موثوقة وصالحة؟",
     "actions": [
-     "تحديد جميع الأماكن التي تُرسل فيها بيانات البطاقات عبر شبكات عامة.",
-     "التحقق من إصدارات TLS وإعدادات خوارزميات التشفير.",
-     "التأكد من أن الشهادات صالحة وغير منتهية."
+     "تحديد جميع النقاط التي تُرسل فيها بيانات البطاقات عبر الشبكات العامة.",
+     "استخدام إصدارات وإعدادات تشفير قوية لبروتوكول TLS وتعطيل الضعيفة.",
+     "الحفاظ على صلاحية الشهادات وتجديدها قبل انتهائها."
     ],
     "justification": "عمليات الإرسال غير المشفرة أو ضعيفة التشفير يمكن اعتراضها."
    }
@@ -1992,9 +1992,9 @@ window.AUDIT_DATA = {
     "Administrator"
    ],
    "actions": [
-    "Check logging settings on servers, databases, and applications.",
-    "Confirm admin actions are logged.",
-    "Verify logs are sent to a central log system (SIEM)."
+    "Enable audit logging on all servers, databases and applications.",
+    "Log all administrator actions.",
+    "Send logs to a central log system (SIEM)."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -2029,9 +2029,9 @@ window.AUDIT_DATA = {
     "question": "هل سجلات التدقيق مفعّلة لجميع مكونات النظام وبيانات حاملي البطاقات، وتسجّل جميع الإجراءات التي يقوم بها المسؤولون؟",
     "simple": "هل تحتفظ جميع الأنظمة بسجل يوضح من فعل ماذا ومتى، وخاصة كل إجراء يقوم به مسؤولو تقنية المعلومات؟",
     "actions": [
-     "التحقق من إعدادات التسجيل على الخوادم وقواعد البيانات والتطبيقات.",
-     "التأكد من تسجيل إجراءات المسؤولين.",
-     "التحقق من إرسال السجلات إلى نظام سجلات مركزي (SIEM)."
+     "تفعيل سجلات التدقيق في جميع الخوادم وقواعد البيانات والتطبيقات.",
+     "تسجيل جميع إجراءات المسؤولين.",
+     "إرسال السجلات إلى نظام سجلات مركزي (SIEM)."
     ],
     "justification": "بدون سجلات لا يمكن اكتشاف الهجمات أو التحقيق فيها."
    }
@@ -2054,9 +2054,9 @@ window.AUDIT_DATA = {
     "SIEM"
    ],
    "actions": [
-    "Review how logs are monitored (SIEM rules, SOC).",
-    "Check evidence of daily reviews.",
-    "Review a sample of recent alerts and their follow-up."
+    "Set up automated log monitoring (SIEM rules, SOC).",
+    "Review logs daily and keep evidence of the reviews.",
+    "Investigate and follow up on all alerts and anomalies."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -2091,9 +2091,9 @@ window.AUDIT_DATA = {
     "question": "هل تتم مراجعة سجلات الأحداث الأمنية وسجلات الأنظمة الحرجة مرة يومياً على الأقل باستخدام آليات آلية؟",
     "simple": "هل يتم فحص السجلات الأمنية يومياً بحثاً عن نشاط مريب، مع أدوات تقوم بمعظم الفحص تلقائياً؟",
     "actions": [
-     "مراجعة طريقة مراقبة السجلات (قواعد SIEM، مركز العمليات الأمنية SOC).",
-     "التحقق من وجود دليل على المراجعات اليومية.",
-     "مراجعة عينة من التنبيهات الأخيرة ومتابعتها."
+     "إعداد مراقبة آلية للسجلات (قواعد SIEM، مركز العمليات الأمنية).",
+     "مراجعة السجلات يوميًا والاحتفاظ بما يثبت المراجعة.",
+     "التحقيق في جميع التنبيهات والحالات الشاذة ومتابعتها."
     ],
     "justification": "السجلات التي لا يراجعها أحد لا توقف الهجمات؛ والمراجعة السريعة تقلل مدة بقاء المهاجم داخل الأنظمة."
    }
@@ -2112,9 +2112,9 @@ window.AUDIT_DATA = {
     "Audit log"
    ],
    "actions": [
-    "Check who can edit or delete logs.",
-    "Confirm the retention setting in the log system.",
-    "Request a log from 10 months ago to test retrieval."
+    "Restrict who can edit or delete logs and protect them from changes.",
+    "Retain logs for at least 12 months, with the last three months immediately available.",
+    "Periodically test that older logs can be retrieved."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -2142,9 +2142,9 @@ window.AUDIT_DATA = {
     "question": "هل سجلات التدقيق محمية من التعديل ويُحتفظ بها لمدة 12 شهراً على الأقل، مع إتاحة آخر ثلاثة أشهر منها فوراً؟",
     "simple": "هل السجلات محمية بحيث لا يستطيع أحد تغييرها أو حذفها، ويُحتفظ بها لمدة سنة على الأقل، مع إتاحة آخر ثلاثة أشهر منها مباشرة؟",
     "actions": [
-     "التحقق ممن يستطيع تعديل السجلات أو حذفها.",
-     "التأكد من إعداد مدة الاحتفاظ في نظام السجلات.",
-     "طلب سجل من قبل 10 أشهر لاختبار إمكانية استرجاعه."
+     "تقييد صلاحية تعديل السجلات أو حذفها وحمايتها من التغيير.",
+     "الاحتفاظ بالسجلات لمدة 12 شهرًا على الأقل، مع إتاحة آخر ثلاثة أشهر فورًا.",
+     "اختبار إمكانية استرجاع السجلات القديمة بشكل دوري."
     ],
     "justification": "يحاول المهاجمون محو آثارهم؛ وغالباً ما تحتاج التحقيقات إلى سجلات من أشهر سابقة."
    }
@@ -2166,9 +2166,9 @@ window.AUDIT_DATA = {
     "CDE (cardholder data environment)"
    ],
    "actions": [
-    "Review IDS/IPS deployment locations on the network diagram.",
-    "Check signatures are kept up to date.",
-    "Review recent alerts and responses."
+    "Deploy IDS/IPS at critical points and show them on the network diagram.",
+    "Keep IDS/IPS engines and signatures up to date.",
+    "Respond to IDS/IPS alerts promptly and record the actions taken."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -2196,9 +2196,9 @@ window.AUDIT_DATA = {
     "question": "هل تراقب تقنيات كشف/منع التسلل كل حركة البيانات عند محيط بيئة CDE والنقاط الحرجة، مع إرسال تنبيهات إلى الموظفين؟",
     "simple": "هل توجد أنظمة تراقب حركة الشبكة حول أنظمة بيانات البطاقات وتكتشف الهجمات (أو تمنعها) وتنبّه الموظفين؟",
     "actions": [
-     "مراجعة مواقع نشر أنظمة IDS/IPS على مخطط الشبكة.",
-     "التحقق من تحديث التواقيع باستمرار.",
-     "مراجعة التنبيهات الأخيرة والاستجابة لها."
+     "نشر أنظمة كشف ومنع التسلل في النقاط الحرجة وإظهارها في مخطط الشبكة.",
+     "تحديث محركات هذه الأنظمة وتواقيعها باستمرار.",
+     "الاستجابة للتنبيهات بسرعة وتوثيق الإجراءات المتخذة."
     ],
     "justification": "أنظمة IDS/IPS تكتشف الهجمات الجارية التي فاتت الضوابط الأخرى."
    }
@@ -2218,9 +2218,9 @@ window.AUDIT_DATA = {
     "Critical files"
    ],
    "actions": [
-    "Identify which critical files are monitored.",
-    "Check alert settings and comparison frequency.",
-    "Review recent alerts and how they were investigated."
+    "Define the critical files to be monitored for changes.",
+    "Configure alerts and compare critical files at least weekly.",
+    "Investigate all alerts and document the outcome."
    ],
    "risk": "Medium",
    "urgency": "Within 1–2 weeks",
@@ -2248,9 +2248,9 @@ window.AUDIT_DATA = {
     "question": "هل تم نشر آلية لاكتشاف التغييرات (مثل مراقبة سلامة الملفات) للتنبيه عند حدوث تغييرات غير مصرح بها على الملفات الحرجة، مع إجراء المقارنات أسبوعياً على الأقل؟",
     "simple": "هل توجد أداة تنبّه الموظفين إذا تم تغيير ملفات النظام المهمة دون إذن، وتقوم بالفحص مرة أسبوعياً على الأقل؟",
     "actions": [
-     "تحديد الملفات الحرجة الخاضعة للمراقبة.",
-     "التحقق من إعدادات التنبيه وعدد مرات المقارنة.",
-     "مراجعة التنبيهات الأخيرة وكيفية التحقيق فيها."
+     "تحديد الملفات الحرجة التي يجب مراقبة تغييرها.",
+     "ضبط التنبيهات ومقارنة الملفات الحرجة أسبوعيًا على الأقل.",
+     "التحقيق في جميع التنبيهات وتوثيق النتيجة."
     ],
     "justification": "التغييرات غير المتوقعة في ملفات النظام علامة رئيسية على الاختراق."
    }
@@ -2274,9 +2274,9 @@ window.AUDIT_DATA = {
     "Containment"
    ],
    "actions": [
-    "Obtain the incident response plan.",
-    "Check it includes roles, contacts, containment steps, and recovery.",
-    "Confirm it includes card brand and acquirer notification."
+    "Establish a documented incident response plan.",
+    "Include roles, contacts, containment steps and recovery procedures in the plan.",
+    "Include card brand and acquirer notification procedures."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -2311,9 +2311,9 @@ window.AUDIT_DATA = {
     "question": "هل توجد خطة للاستجابة للحوادث تتضمن الأدوار واستراتيجيات التواصل (بما في ذلك إبلاغ شركات البطاقات والبنوك المحصِّلة) وإجراءات الاحتواء واستعادة الأعمال؟",
     "simple": "هل لدى البنك خطة مكتوبة لما يجب فعله أثناء أي هجوم إلكتروني: من يفعل ماذا، ومن يجب إبلاغه (بما في ذلك شركات البطاقات)، وكيف يتم إيقاف الضرر، وكيف تعود الأعمال إلى العمل؟",
     "actions": [
-     "الحصول على خطة الاستجابة للحوادث.",
-     "التحقق من أنها تتضمن الأدوار وجهات الاتصال وخطوات الاحتواء والاستعادة.",
-     "التأكد من أنها تتضمن إبلاغ شركات البطاقات والبنك المحصِّل."
+     "وضع خطة موثقة للاستجابة للحوادث.",
+     "تضمين الأدوار وجهات الاتصال وخطوات الاحتواء وإجراءات التعافي في الخطة.",
+     "تضمين إجراءات إبلاغ شركات البطاقات والبنك المُحصِّل."
     ],
     "justification": "الاستجابة البطيئة أو المرتبكة تحوّل حادثاً صغيراً إلى اختراق كبير."
    }
@@ -2333,9 +2333,9 @@ window.AUDIT_DATA = {
     "Tabletop exercise"
    ],
    "actions": [
-    "Obtain the date and report of the last plan test (e.g., tabletop exercise).",
-    "Check lessons learned were used to update the plan.",
-    "Confirm the plan's review date."
+    "Test the incident response plan at least once a year (e.g., tabletop exercise) and document the results.",
+    "Update the plan using lessons learned.",
+    "Review the plan annually and record the review date."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -2363,9 +2363,9 @@ window.AUDIT_DATA = {
     "question": "هل تتم مراجعة خطة الاستجابة للحوادث وتحديثها واختبارها مرة كل 12 شهراً على الأقل؟",
     "simple": "هل تتم مراجعة هذه الخطة وتحديثها والتدرب عليها (مثلاً من خلال تمرين محاكاة) مرة واحدة في السنة على الأقل؟",
     "actions": [
-     "الحصول على تاريخ وتقرير آخر اختبار للخطة (مثل تمرين المحاكاة النظري).",
-     "التحقق من استخدام الدروس المستفادة لتحديث الخطة.",
-     "التأكد من تاريخ مراجعة الخطة."
+     "اختبار خطة الاستجابة للحوادث مرة سنويًا على الأقل (مثل تمرين محاكاة مكتبي) وتوثيق النتائج.",
+     "تحديث الخطة وفق الدروس المستفادة.",
+     "مراجعة الخطة سنويًا وتسجيل تاريخ المراجعة."
     ],
     "justification": "الخطط غير المختبرة عادةً ما تفشل في الحوادث الحقيقية."
    }
@@ -2383,9 +2383,9 @@ window.AUDIT_DATA = {
     "Incident"
    ],
    "actions": [
-    "Identify the incident response team.",
-    "Review training records for each member.",
-    "Check training frequency."
+    "Formally appoint the incident response team.",
+    "Train every team member on their response duties and keep training records.",
+    "Set and follow a defined training frequency."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -2406,9 +2406,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم تدريب الموظفين المسؤولين عن الاستجابة للحوادث تدريباً مناسباً ودورياً؟",
     "simple": "هل يتم تدريب أعضاء فريق الاستجابة للحوادث بانتظام حتى يعرفوا بالضبط ما يجب عليهم فعله؟",
     "actions": [
-     "تحديد أعضاء فريق الاستجابة للحوادث.",
-     "مراجعة سجلات التدريب لكل عضو.",
-     "التحقق من دورية التدريب."
+     "تعيين فريق الاستجابة للحوادث بشكل رسمي.",
+     "تدريب كل عضو على مهام الاستجابة والاحتفاظ بسجلات التدريب.",
+     "تحديد وتيرة للتدريب والالتزام بها."
     ],
     "justification": "فريق الاستجابة المدرَّب يحتوي الحوادث بشكل أسرع ويحافظ على الأدلة."
    }
@@ -2427,9 +2427,9 @@ window.AUDIT_DATA = {
     "Incident response plan"
    ],
    "actions": [
-    "Review the procedure for unexpected PAN discovery.",
-    "Check it includes retrieval, secure deletion, or migration into the CDE.",
-    "Ask whether data discovery tools are used to find stray PAN."
+    "Establish a procedure for handling PAN found in unexpected places.",
+    "Include retrieval, secure deletion or migration into the CDE in the procedure.",
+    "Use data discovery tools to find stray PAN."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -2450,9 +2450,9 @@ window.AUDIT_DATA = {
     "question": "هل توجد إجراءات للاستجابة للحوادث في حال العثور على رقم PAN مخزن في أي مكان غير متوقع؟",
     "simple": "إذا ظهرت أرقام بطاقات في مكان لا ينبغي أن تكون فيه (مثل بريد إلكتروني أو جدول بيانات على مجلد مشترك)، فهل يوجد إجراء محدد للتعامل مع ذلك؟",
     "actions": [
-     "مراجعة الإجراء الخاص باكتشاف رقم PAN بشكل غير متوقع.",
-     "التحقق من أنه يتضمن الاسترجاع أو الحذف الآمن أو النقل إلى بيئة CDE.",
-     "السؤال عما إذا كانت تُستخدم أدوات اكتشاف البيانات للعثور على أرقام PAN المتفرقة."
+     "وضع إجراء للتعامل مع أرقام البطاقات التي تُكتشف في أماكن غير متوقعة.",
+     "تضمين الاسترجاع أو الحذف الآمن أو النقل إلى بيئة بيانات البطاقات في الإجراء.",
+     "استخدام أدوات اكتشاف البيانات للعثور على أرقام البطاقات المتناثرة."
     ],
     "justification": "بيانات البطاقات الموجودة في أماكن غير متوقعة (مثل رسائل البريد الإلكتروني وجداول البيانات) تكون عادةً غير محمية."
    }
@@ -2473,9 +2473,9 @@ window.AUDIT_DATA = {
     "Integrity check"
    ],
    "actions": [
-    "Review the backup schedule and coverage.",
-    "Obtain results of the most recent restore test.",
-    "Confirm at least one backup copy is offline or immutable."
+    "Define a backup schedule that covers all critical systems and data.",
+    "Test restores regularly and keep the results.",
+    "Keep at least one backup copy offline or immutable."
    ],
    "risk": "High",
    "urgency": "Within 1–2 weeks",
@@ -2503,9 +2503,9 @@ window.AUDIT_DATA = {
     "question": "هل يتم إنشاء نسخ احتياطية من البيانات وحمايتها والمحافظة عليها واختبارها بانتظام، مع التحقق من سلامتها قبل الاستعادة؟",
     "simple": "هل يقوم البنك بعمل نسخ من بياناته المهمة، ويحفظها بأمان، ويختبر بانتظام إمكانية استعادتها والتأكد من أنها لم تتلف؟",
     "actions": [
-     "مراجعة جدول النسخ الاحتياطي ونطاق تغطيته.",
-     "الحصول على نتائج أحدث اختبار للاستعادة.",
-     "التأكد من وجود نسخة احتياطية واحدة على الأقل غير متصلة بالشبكة أو غير قابلة للتعديل."
+     "تحديد جدول للنسخ الاحتياطي يشمل جميع الأنظمة والبيانات الحرجة.",
+     "اختبار الاستعادة بانتظام والاحتفاظ بالنتائج.",
+     "الاحتفاظ بنسخة احتياطية واحدة على الأقل غير متصلة أو غير قابلة للتعديل."
     ],
     "justification": "النسخ الاحتياطية الموثوقة هي خط الدفاع الرئيسي ضد برامج الفدية، وهي ضرورية لاستمرار الخدمات المصرفية."
    }
@@ -2525,9 +2525,9 @@ window.AUDIT_DATA = {
     "Account data"
    ],
    "actions": [
-    "Obtain the TPSP list.",
-    "Compare it to contracts and payments to find missing vendors.",
-    "Check each entry describes the service provided."
+    "Maintain a list of all third-party service providers (TPSPs).",
+    "Reconcile the list with contracts and payments and add any missing vendors.",
+    "Describe the service provided by each TPSP in the list."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -2555,9 +2555,9 @@ window.AUDIT_DATA = {
     "question": "هل توجد قائمة بجميع مقدمي الخدمات من الأطراف الخارجية (TPSPs) الذين يتعاملون مع بيانات الحسابات أو قد يؤثرون على أمنها، مع وصف لكل خدمة؟",
     "simple": "هل يحتفظ البنك بقائمة بجميع الشركات الخارجية التي تتعامل مع بيانات البطاقات أو قد تؤثر على أمنها، مع وصف لما تقوم به كل منها؟",
     "actions": [
-     "الحصول على قائمة مقدمي الخدمات (TPSP).",
-     "مقارنتها بالعقود والمدفوعات لاكتشاف الموردين غير المدرجين.",
-     "التحقق من أن كل بند يصف الخدمة المقدمة."
+     "الاحتفاظ بقائمة بجميع مقدمي الخدمات من الأطراف الثالثة.",
+     "مطابقة القائمة مع العقود والمدفوعات وإضافة أي موردين ناقصين.",
+     "وصف الخدمة التي يقدمها كل مقدم خدمة في القائمة."
     ],
     "justification": "لا يمكن تقييم موردين غير معروفين؛ والعديد من الاختراقات تبدأ من طرف خارجي."
    }
@@ -2577,9 +2577,9 @@ window.AUDIT_DATA = {
     "TPSP (third-party service provider)"
    ],
    "actions": [
-    "Sample contracts with key TPSPs.",
-    "Check for security responsibility clauses.",
-    "Confirm contracts are current."
+    "Put written agreements in place with all key TPSPs.",
+    "Include clear security responsibility clauses in each contract.",
+    "Keep contracts current and renew them before they expire."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -2607,9 +2607,9 @@ window.AUDIT_DATA = {
     "question": "هل تتضمن الاتفاقيات المكتوبة مع جميع مقدمي الخدمات (TPSPs) إقرارهم بمسؤوليتهم عن أمن بيانات الحسابات؟",
     "simple": "هل تنص العقود مع تلك الشركات الخارجية كتابةً على أنها مسؤولة عن حماية بيانات البطاقات التي تتعامل معها؟",
     "actions": [
-     "اختيار عينة من العقود مع مقدمي الخدمات الرئيسيين.",
-     "البحث عن بنود المسؤولية الأمنية.",
-     "التأكد من أن العقود سارية."
+     "إبرام اتفاقيات مكتوبة مع جميع مقدمي الخدمات الرئيسيين.",
+     "تضمين بنود واضحة للمسؤوليات الأمنية في كل عقد.",
+     "الحفاظ على سريان العقود وتجديدها قبل انتهائها."
     ],
     "justification": "بدون مسؤولية تعاقدية، تكون خيارات البنك محدودة إذا تسبب مورد في اختراق."
    }
@@ -2630,9 +2630,9 @@ window.AUDIT_DATA = {
     "TPSP (third-party service provider)"
    ],
    "actions": [
-    "Review the vendor monitoring program.",
-    "Obtain current Attestations of Compliance (AOCs) for key TPSPs.",
-    "Check for expired or missing AOCs."
+    "Run a program to monitor vendors' compliance at least once a year.",
+    "Collect current Attestations of Compliance (AOCs) from key TPSPs.",
+    "Follow up on expired or missing AOCs."
    ],
    "risk": "Medium",
    "urgency": "Within 1–3 months",
@@ -2660,9 +2660,9 @@ window.AUDIT_DATA = {
     "question": "هل يوجد برنامج لمراقبة حالة امتثال كل مقدم خدمة (TPSP) لمعيار PCI DSS مرة كل 12 شهراً على الأقل؟",
     "simple": "مرة في السنة على الأقل، هل يتحقق البنك مما إذا كانت كل شركة من تلك الشركات الخارجية ما زالت تستوفي قواعد PCI DSS؟",
     "actions": [
-     "مراجعة برنامج مراقبة الموردين.",
-     "الحصول على شهادات الامتثال (AOC) الحالية لمقدمي الخدمات الرئيسيين.",
-     "البحث عن شهادات امتثال منتهية أو مفقودة."
+     "تطبيق برنامج لمتابعة التزام الموردين مرة سنويًا على الأقل.",
+     "جمع شهادات الالتزام (AOC) الحالية من مقدمي الخدمات الرئيسيين.",
+     "متابعة الشهادات المنتهية أو المفقودة."
     ],
     "justification": "قد يضعف أمن المورد مع مرور الوقت؛ والفحوصات السنوية تكشف ذلك."
    }
@@ -2681,9 +2681,9 @@ window.AUDIT_DATA = {
     "TPSP (third-party service provider)"
    ],
    "actions": [
-    "Obtain the responsibility matrix for each key TPSP.",
-    "Check that shared requirements have clear owners.",
-    "Confirm the matrix matches contracts."
+    "Maintain a responsibility matrix for each key TPSP.",
+    "Assign a clear owner to every shared requirement.",
+    "Keep the matrix consistent with the contracts."
    ],
    "risk": "Low",
    "urgency": "Within 1–3 months",
@@ -2704,9 +2704,9 @@ window.AUDIT_DATA = {
     "question": "هل تم توثيق متطلبات PCI DSS التي يديرها كل مقدم خدمة (TPSP)، وتلك التي يديرها البنك، وتلك المشتركة بينهما؟",
     "simple": "هل هو موثق بوضوح أي القواعد الأمنية تتولاها كل شركة خارجية، وأيها يتولاها البنك، وأيها يتشاركانها؟",
     "actions": [
-     "الحصول على مصفوفة المسؤوليات لكل مقدم خدمة رئيسي.",
-     "التحقق من أن للمتطلبات المشتركة مسؤولين واضحين.",
-     "التأكد من تطابق المصفوفة مع العقود."
+     "الاحتفاظ بمصفوفة مسؤوليات لكل مقدم خدمة رئيسي.",
+     "تحديد مسؤول واضح لكل متطلب مشترك.",
+     "الحفاظ على اتساق المصفوفة مع العقود."
     ],
     "justification": "المسؤولية غير الواضحة تؤدي إلى ضوابط يفترض كل طرف أن الطرف الآخر يقوم بها."
    }

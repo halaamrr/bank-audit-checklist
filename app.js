@@ -385,9 +385,12 @@
         (src ? '<a class="btn ghost sm" href="' + esc(src.url) + '" target="_blank" rel="noopener">' + ic("ext") + esc(t("openSource")) + "</a>" : "") + "</div></div></details>";
     }).join("");
   }
+  function actionsNote() {
+    return '<div class="act-note"><b>' + esc(t("actResp")) + "</b><p>" + esc(t("actDesc")) + "</p></div>";
+  }
   function actionsList(it) {
     var s = st(it.id), acts = tx(it, "actions"), done = s.actions.filter(Boolean).length;
-    return '<div class="act-h">' + bar(pct(done, acts.length), "#1F8A5B") + "<span>" + done + "/" + acts.length + " " + esc(t("tasksDone")) + "</span></div>" +
+    return actionsNote() + '<div class="act-h">' + bar(pct(done, acts.length), "#1F8A5B") + "<span>" + done + "/" + acts.length + " " + esc(t("tasksDone")) + "</span></div>" +
       '<ul class="acts">' + acts.map(function (a, i) {
         var enh = isEnh(it.actions[i]);
         return '<li><label><input type="checkbox" data-act="task" data-id="' + it.id + '" data-i="' + i + '"' + (s.actions[i] ? " checked" : "") + '><span class="tag ' + (enh ? "enh" : "ver") + '">' + esc(enh ? t("enhancement") : t("verification")) + "</span><span>" + esc(enh ? stripEnh(a) : a) + "</span></label></li>";
@@ -407,7 +410,7 @@
   function originalEnglish(it) {
     if (!ar()) return "";
     return '<details class="orig"><summary>' + esc(t("originalEn")) + '</summary><div dir="ltr" lang="en"><p><b>TL;DR:</b> ' + esc(it.tldr) + "</p><p><b>Audit question:</b> " + esc(it.question) + "</p><p><b>Simple explanation:</b> " + esc(it.simple) +
-      "</p><p><b>Associated action items:</b></p><ul>" + it.actions.map(function (a) { return "<li>" + esc(a) + "</li>"; }).join("") + "</ul><p><b>Justification:</b> " + esc(it.justification) + "</p></div></details>";
+      "</p><p><b>Associated Action Items:</b></p><ul>" + it.actions.map(function (a) { return "<li>" + esc(a) + "</li>"; }).join("") + "</ul><p><b>Justification:</b> " + esc(it.justification) + "</p></div></details>";
   }
   function detail(it, ctx) {
     var h = '<div class="detail">';
@@ -581,7 +584,7 @@
     h += rsec(6, t("rp6"), rtable([t("domain"), t("openFindings"), t("kpi_assessed")], DOMAINS.map(function (d) { var o = domainStats(d); return [esc(dn(d)), o.open, o.assessed + "/" + o.total]; })));
     var top = f.slice(0, 10);
     h += rsec(7, t("rp7"), top.length ? rtable(["#", t("control"), t("risk"), t("urgency"), t("status")], top.map(function (it) { return [it.id, "<b>" + esc(tx(it, "tldr")) + '</b><br><small class="muted">' + esc(dn(it.section)) + " · " + esc(it.standards.join(", ")) + "</small>", riskBadge(it.risk), urgBadge(it.urgency), statusBadge(st(it.id).status)]; })) : '<p class="muted">' + esc(t("noFindings")) + "</p>");
-    h += rsec(8, t("rp8"), top.length ? top.map(function (it) {
+    h += rsec(8, t("rp8"), top.length ? '<div class="act-note"><b>' + esc(t("f_actions")) + "</b></div>" + actionsNote() + top.map(function (it) {
       return '<div class="rp-rec"><b>#' + it.id + " " + esc(tx(it, "tldr")) + '</b><p class="muted">' + esc(tx(it, "justification")) + "</p><ul>" + tx(it, "actions").map(function (a, i) { return "<li>" + (isEnh(it.actions[i]) ? "<em>" + esc(t("enhancement")) + ":</em> " : "") + esc(stripEnh(a)) + "</li>"; }).join("") + "</ul></div>";
     }).join("") : '<p class="muted">' + esc(t("noFindings")) + "</p>");
     h += rsec(9, t("rp9"), f.length ? URGS.map(function (u) {
